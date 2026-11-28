@@ -1,54 +1,54 @@
 # 📊 Analysis of Online Learning Courses
 
-## ℹ️ О проекте
-Данный проект посвящён исследовательскому анализу данных (EDA) пользователей онлайн-курсов.  
-Цель проекта — выявить ключевые факторы, влияющие на завершение курса, причины отказа и уровень удовлетворённости пользователей.
+## ℹ️ About the Project
+This project contains an exploratory data analysis (EDA) of online course users.  
+The goal is to identify key factors associated with course completion, reasons for dropping out, and user satisfaction.
 
-Данные включают информацию о 500 пользователях и 10 признаках, таких как уровень подготовки, тип курса, платформа, затрачиваемое время и оценки.
+The data covers 500 users and includes 10 features, such as experience level, course type, platform, time spent, and ratings.
 
-## 🛠 Используемые инструменты
-- **Python 3**  
-- **Pandas, NumPy** — работа с данными   
-- **Matplotlib, Seaborn** — визуализация  
-- **SciPy** — статистические тесты (t-test, ANOVA, Levene, Kruskal-Wallis) 
+## 🛠 Tools Used
+- **Python 3**
+- **Pandas, NumPy** — data processing
+- **Matplotlib, Seaborn** — visualization
+- **SciPy** — statistical tests (t-test, ANOVA, Levene, Kruskal-Wallis)
 
-## 🔍 Этапы проекта
-1. **Подготовка данных**  
-   - Проверка типов данных, пропусков и дубликатов 
-   - Определение уникальных значений категориальных и порядковых признаков  
+## 🔍 Project Stages
+1. **Data preparation**
+   - Check data types, missing values, and duplicates
+   - Explore unique values of categorical and ordinal features
 
-2. **Исследовательский анализ данных (EDA)**  
-   - Описательная статистика числовых признаков   
-   - Визуализация распределений и выявление выбросов 
-   - Анализ зависимостей между признаками и статусом завершения курса  
+2. **Exploratory data analysis (EDA)**
+   - Generate descriptive statistics for numerical features
+   - Visualize distributions and identify outliers
+   - Analyze relationships between features and course completion status
 
-3. **Проверка гипотез**  
-   В проекте проверялись 10 гипотез, включая:  
-   - Больше половины пользователей проходят технические курсы  
-   - Профессионалы чаще бросают обучение  
-   - Влияние времени, затраченного на курс, на его завершение  
-   - Зависимость оценки курса от платформы   
-   - Средняя оценка курса = 3  
+3. **Hypothesis testing**
+   The project tests 10 hypotheses, including:
+   - More than half of the users take technical courses
+   - Professionals are more likely to drop out
+   - The effect of time spent on course completion
+   - The relationship between course rating and platform
+   - The mean course rating is 3
 
-   Для проверки гипотез использовались:  
-   - **t-test** для сравнения средних двух групп  
-   - **ANOVA** и **Kruskal-Wallis** для сравнения нескольких групп  
-   - **Тест Левена** для проверки равенства дисперсий  
+   The following tests are used:
+   - **t-test** to compare means between two groups
+   - **ANOVA** and **Kruskal-Wallis** to compare several groups
+   - **Levene's test** to check equality of variances
 
-4. **Выводы**  
-   - Большинство пользователей выбирают **нетехнические курсы**  
-   - **Первокурсники** чаще всего прекращают обучение, **профессионалы** — реже всего  
-   - Основные причины отказа: **Time Constraint** и **Too Difficult**   
-   - Средняя оценка курсов соответствует **3**, а платформа не оказывает значимого влияния  
+4. **Conclusions**
+   - Most users choose **non-technical courses**
+   - **Beginners** most often discontinue their studies, while **professionals** do so least often
+   - The main dropout reasons are **Time Constraint** and **Too Difficult**
+   - The average course rating is **3**, and the platform has no significant effect
 
-## 📝 Ключевые результаты
-- Успешность прохождения курса определяется **индивидуальными особенностями участников**, их восприятием сложности и временем, а не формальными характеристиками курса
-- Средняя оценка курсов — 3   
-- Основные причины отказа: «Time Constraint» и «Too Difficult»  
+## 📝 Key Findings
+- Course completion success is determined by participants' individual characteristics and their perception of difficulty and time requirements rather than by formal course characteristics
+- The average course rating is 3
+- The main dropout reasons are “Time Constraint” and “Too Difficult”
 
-## 🚀 Как использовать
-1. Склонируйте репозиторий:  
+## 🚀 How to Use
+1. Clone the repository:
 ```bash
 git clone https://github.com/coretlwww/analysis_OnlineLearning.git
 ```
-2. Запустите Jupyter Notebook main_notebook.ipynb и следуйте шагам анализа
+2. Open `main_notebook.ipynb` in Jupyter Notebook and follow the analysis steps.
